@@ -1,0 +1,163 @@
+{
+  "lastUpdated": "2026-12-06",
+  "experience": [
+    {
+      "id": "exp-1",
+      "role": "Intern",
+      "company": "Steel Authority of India Limited",
+      "type": "Internship",
+      "location": "Salem, Tamil Nadu, India (On-site)",
+      "startDate": "Dec 2026",
+      "endDate": "Present",
+      "description": [
+        "Gaining on-site industrial exposure across steel plant operations, steel making, and sheet metal processes.",
+        "Applying core mechanics and electronics principles within a large-scale manufacturing environment."
+      ],
+      "skills": [
+        "Steel",
+        "Steel Making",
+        "Sheet Metal",
+        "Steel Plant",
+        "Mechanics",
+        "Electronics"
+      ]
+    },
+    {
+      "id": "exp-2",
+      "role": "C++ Developer Intern",
+      "company": "CODTECH IT SOLUTIONS",
+      "type": "Internship",
+      "location": "Hyderabad, Telangana, India",
+      "startDate": "Jun 2025",
+      "endDate": "Jul 2025",
+      "description": [
+        "Applied object-oriented programming principles to design, debug, and optimize core C++ functionalities.",
+        "Managed code changes and collaborative workflows using Git version control and modern development tools."
+      ],
+      "skills": [
+        "C++",
+        "Object-Oriented Programming",
+        "Git",
+        "Debugging"
+      ]
+    },
+    {
+      "id": "exp-3",
+      "role": "Content Writing & Marketing Intern",
+      "company": "Kshitiksha Foundation",
+      "type": "Internship",
+      "location": "Noida, Uttar Pradesh, India",
+      "startDate": "May 2025",
+      "endDate": "Jun 2025",
+      "description": [
+        "Researched and authored blog articles and social media copy aligned with audience engagement goals.",
+        "Enhanced SEO keywords for data-driven reach and coordinated publishing via an editorial calendar."
+      ],
+      "skills": [
+        "Web Content Writing",
+        "SEO Optimization",
+        "Editorial Calendar",
+        "Research"
+      ]
+    },
+    {
+      "id": "exp-4",
+      "role": "C++ Developer Intern",
+      "company": "Pinnacle Labs",
+      "type": "Internship",
+      "location": "Kolkata, West Bengal, India",
+      "startDate": "May 2025",
+      "endDate": "Jun 2025",
+      "description": [
+        "Developed and optimized modular C++ features using clean Object-Oriented Programming architecture.",
+        "Collaborated through GitHub repositories to deliver assigned engineering milestones on schedule."
+      ],
+      "skills": [
+        "C++",
+        "OOP Design",
+        "GitHub",
+        "Modular Architecture"
+      ]
+    },
+    {
+      "id": "exp-5",
+      "role": "Personal Portfolio Website",
+      "company": "Independent Web Build",
+      "type": "Project",
+      "location": "Remote",
+      "startDate": "2025",
+      "endDate": "2026",
+      "description": [
+        "Built a responsive personal portfolio using HTML, CSS, and JavaScript to showcase education, internships, and technical skills.",
+        "Published live archive and integrated direct contact pathways and external developer profiles."
+      ],
+      "skills": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "Responsive Design"
+      ]
+    },
+    {
+      "id": "exp-6",
+      "role": "GitHub & Open Source Code Repositories",
+      "company": "JEEVITH007TECH",
+      "type": "Project",
+      "location": "Remote",
+      "startDate": "2024",
+      "endDate": "Present",
+      "description": [
+        "Maintained C++, Python, and Web Development repositories along with technical documentation.",
+        "Practiced version-controlled software delivery and clean modular code organization."
+      ],
+      "skills": [
+        "C++",
+        "Python",
+        "HTML & CSS",
+        "GitHub"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "id": "cert-1",
+      "title": "LinkedIn Verified Certifications & Credentials",
+      "issuer": "LinkedIn Profile Archive",
+      "issueDate": "2025 – 2026",
+      "credentialId": "",
+      "credentialUrl": "https://www.linkedin.com/in/jeevithkumar-sundarraj-28ba48327/details/certifications/",
+      "skills": [
+        "C++",
+        "Python",
+        "Web Development",
+        "Technical Writing"
+      ]
+    },
+    {
+      "id": "cert-2",
+      "title": "C++ Software Development Internship Completion",
+      "issuer": "CODTECH IT SOLUTIONS & Pinnacle Labs",
+      "issueDate": "Jul 2025",
+      "credentialId": "",
+      "credentialUrl": "",
+      "skills": [
+        "C++ (OOP)",
+        "Software Debugging",
+        "Git & GitHub"
+      ]
+    },
+    {
+      "id": "cert-3",
+      "title": "Content Writing & SEO Marketing Internship",
+      "issuer": "Kshitiksha Foundation",
+      "issueDate": "Jun 2025",
+      "credentialId": "",
+      "credentialUrl": "",
+      "skills": [
+        "Web Content Writing",
+        "SEO Keywords",
+        "Editorial Management"
+      ]
+    }
+  ]
+}
